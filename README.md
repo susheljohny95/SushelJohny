@@ -12,9 +12,11 @@ Manual & automation testing for web, mobile and APIs. Based in Cork, Ireland.
 - Methodologies: Agile / Scrum
 
 ### 🧪 Featured Projects
-- **Manual-Testing-Portfolio** — test plan, test cases, bug reports.  
-- **Selenium-Pytest-Automation** — small automation sample (login test).  
-- **Postman-API-Tests** — API collection & reports.
+### 📁 My Projects
+- 👉 [Manual Testing Portfolio](https://github.com/susheljohny95/Manual-Testing-Portfolio)
+- 👉 [Selenium Pytest Automation](https://github.com/susheljohny95/Selenium-Pytest-Automation)
+- 👉 [Postman API Tests](https://github.com/susheljohny95/Postman-API-Tests)
+
 
 ### 📄 CV
 - [Download my CV](/mnt/data/Sushel.pdf)  ← (local copy uploaded in this chat)
